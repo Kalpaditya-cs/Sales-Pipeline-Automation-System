@@ -208,16 +208,3 @@ Delivered two tailored, step-by-step operational manuals alongside deployment to
 * **Sales Team User Manual:** Teams hub entry, sectioned form logging, stacking multiple POs under one project, PDF linking, and using the `Submit to Finance` toggle.
 
 ---
-
-## Suggested Repository Structure
-
-```text
-m365-contract-pipeline-automation/
-├── README.md
-├── assets/
-│   ├── executive-dashboard-dummy.png   # Redacted/dummy-data dashboard screenshot
-│   ├── json-intake-form-dummy.png      # 3-section form screenshot
-│   └── power-automate-logic.png        # Sanitized flow diagram screenshot
-└── config/
-    └── sharepoint-form-layout.json     # Reusable JSON body formatting config
-```
